@@ -1,0 +1,222 @@
+body{
+    font-family: 'Nunito', sans-serif;
+}
+/*css pour les voyages */
+.container{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: center;
+    border-left: 8px solid #d6eaf8 ;
+    border-right: 8px solid #d6eaf8;
+    
+}
+.box{
+    background-color: #ebf5fb;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    width: 350px;
+    display: flex;
+    gap: 5px;
+    flex-direction: column;
+    justify-content: space-between;
+    
+}
+.box-ville{
+    text-align: center;
+    font-size: 1.7em;
+    margin: 0px;
+    margin-bottom: 12px;
+    font-weight: bold;
+    color: #1b4f72;
+}
+.pays{
+    display: flex;
+    align-items: center;
+    font-size: 1.1em;
+
+}
+.climat{
+    margin-bottom: 6px;
+    margin-top: 4px;
+}
+.date{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+.fas.fa-plane-departure{
+    color :#3498db ;
+}
+.fas.fa-plane-arrival{
+    margin-left: 2px;
+    color: #2c3e50;
+}
+.fa-solid.fa-arrow-right{ /* css fleche droite */
+    font-size: 17px; 
+}
+.fas{
+    font-size: 23px;
+}
+
+/* */
+.titre-voyage{
+    text-align: center;
+    color: #1b4f72;
+    font-size: 4em;
+}
+.titre-main-voy{
+    text-align: center;
+    margin-bottom: 120px;
+    font-size: 2.5em;
+    color: #1b4f72;
+}
+.presentation{
+    margin-top: 150px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: #1b4f72;
+    font-size: 1.3em;
+}
+.nom-site{
+    font-style: oblique;
+    font-size: 2.5em;
+    font-weight: 500;
+    margin-right: 5px;
+    border-right: 5px solid #f0f3f4;
+    padding-right: 20px;
+}
+.entete-voyage{
+    padding-top: 90px;
+    background-color: #d6eaf8;
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-bottom:90px ;
+}
+.main-voyage{
+    padding-top: 90px;
+    padding-bottom:90px;
+    width: 70%;
+    margin: auto;
+}
+/* css pour effet d'affichage "ecriture" */
+
+/*css image*/
+.flag{
+    width: 30px;
+    height: 25px;
+    object-fit :cover;
+    border-radius: 20px;
+    margin-left: 10px;
+}
+/* css bouton */
+.box-bouton{
+    display: flex;
+    justify-content: flex-end;
+    margin-top: auto;
+}
+.bouton-voyage{
+    margin-top: 7px;
+    font-weight: 600;
+    padding-left: 18px;
+    padding-right: 18px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    color:whitesmoke;
+    background-color: #0099ff ;
+    border: 2px solid #0099ff ;
+    border-radius: 3px;
+    transition: background-color 0.4s;
+}
+.bouton-voyage:hover{
+    background-color: white;
+    color: #0099ff ;
+    border: 2px solid #0099ff ;
+}
+.prix{
+    width: 40%;
+    margin: auto;
+    border-left: 7px solid rgb(255, 255, 255);
+    border-right: 7px solid rgb(255, 255, 255);
+    border-radius: 3px;
+    text-align: center;
+    font-size: 1.3em;
+    font-style: italic;
+    margin-top: 4px;
+    margin-bottom: 4px;
+} 
+/* css pour le tri et la recherche */
+.ligne-search{
+    padding-bottom: 25px;
+    border-bottom: 8px solid #d6eaf8;
+    width: 73%;
+    margin: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin-bottom: 60px;
+    height: 40px;
+}
+#tri{
+    width: 20%; 
+    border-left: 2px solid #95a5a6;
+    border-bottom: 2px solid #95a5a6;
+    border-top: 2px solid #95a5a6;
+    border-right: none;
+    border-radius: 4px;
+}
+.search{
+    border-left: 2px solid #95a5a6;
+    border-bottom: 2px solid #95a5a6;
+    border-top: 2px solid #95a5a6;
+    border-right: none;
+    width: 70%;
+    border-radius: 4px;
+}
+.bouton-recherche{
+    width: 10%;
+    background-color: #ccd1d1  ;
+    border-radius: 4px;
+}
+.bouton-recherche:hover{
+    background-color: #0099ff;
+    color: white ;
+    border: 2px solid #0099ff ;
+}
+button{
+    cursor: pointer;
+}
+#tri:focus{
+    border-left: 2px solid #0099ff;
+    border-bottom: 2px solid #0099ff;
+    border-top: 2px solid #0099ff;
+    border-right: none;
+    box-shadow: 0 0 5px #1788de4f;
+}
+.search:focus{
+    border-left: 2px solid #0099ff;
+    border-bottom: 2px solid #0099ff;
+    border-top: 2px solid #0099ff;
+    border-right: none;
+    box-shadow: 0 0 5px #1788de4f;
+    outline: none;
+}
+/* css pour message de recherche */
+.message-search{
+    text-align: center;
+    color: #1b4f72 ;
+    font-size: 1.2em;
+    margin-bottom: 30px;
+}
+
+/* css pour la page de reservation-destination */
+.selection_voy{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 50px
+}

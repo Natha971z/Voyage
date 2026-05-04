@@ -1,0 +1,117 @@
+body{
+    font-family: 'Nunito', sans-serif;
+}
+.galerie{
+    padding-top: 80px;
+    padding-bottom: 15px;
+    padding-left: 40px;
+    border-top: 8px solid #f0f3f4  ;
+    border-left: 8px solid #f0f3f4 ;
+    border-top-left-radius: 20px;
+    width: 65%;
+    margin: auto;
+    display: flex ;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 50px;
+}
+.elem-galerie{
+    width: 400px;
+    height: 300px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+.ville-description{
+    width: 35%;
+    margin: auto;
+    margin-bottom: 100px;
+}
+.ville{
+    text-align: center;
+    color: #1b4f72;
+    margin-top: 90px;
+    font-size: 4em;
+    margin-bottom: 0px;
+}
+.descrip{
+    font-style: italic;
+    font-weight: 400;
+    color: #1b4f72;
+    margin-top: 0px;
+    text-align: end;
+    font-size: 2.5em;
+    
+}
+h2{
+    color: #1b4f72;
+    text-align: center;
+    font-size: 2em;
+}
+.entree-galerie{
+    padding-bottom: 90px;
+    background-color: #d6eaf8;
+}
+.no-image{
+    font-size: 1.4em;
+}
+/*css des etoiles*/
+.fas.fa-star, .far.fa-star{
+    font-size: 1.2em;
+    width: 25px;
+    height: auto;
+    color:#f4d03f ;
+}
+/*css du logo commentaire*/
+.fas.fa-comment-dots{
+    margin-left: 4px;
+    color: #3498db;
+}
+/*CSS avis*/
+.section-avis{
+    padding-top: 40px;
+    padding-bottom:90px ;
+}
+.box-avis{
+    padding-top: 10px;
+    padding-left: 4px;
+    padding-right: 4px;
+    width: 450px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 70px;
+    border: 1px solid white ;
+    background-color: #f4f6f7 ;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.container-avis{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+.date{
+    font-size: small;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end ;
+    align-items: flex-end ;
+}
+.sans-pp{
+    width: 80px;
+    height: auto;
+}
+h3{
+    font-size: 1.25em;
+    margin-top: 0;
+}
+.comm{
+    font-size: 1.2em;
+    margin-top: 30px;
+}
+

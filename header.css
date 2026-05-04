@@ -1,0 +1,48 @@
+body{
+    margin: 0;
+
+}
+a{
+    text-decoration: none;
+}
+a:hover{
+    text-decoration: underline;
+}
+nav{
+    color: white;
+    background-color: skyblue;
+    gap: 50px;
+    font-size: 1.3em;
+}
+ul{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.menu{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    align-items: center;
+}
+li{
+    color: white;
+    list-style: none;
+}
+.login{
+    color: skyblue;
+    padding: 6px;
+    background-color: white;
+    margin-right: 50px;
+    border: 2px solid ;
+    border-radius: 7px;
+}
+.logo{
+    height: auto;
+    width: 75px;
+}
+.fa-nav{
+    font-size: 16px;
+    margin-left: 2px;
+}

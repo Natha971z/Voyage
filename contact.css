@@ -1,0 +1,83 @@
+body{
+    
+    font-family: 'Nunito', sans-serif;
+}
+.gauche{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    width: 40%;
+    padding-left: 70px;
+}
+.droite{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    width: 60%;
+}
+main{
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+section{
+    display: flex;
+ 
+}
+form{
+    display : flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    border: 2px solid;
+    margin-left: 40%;
+    margin-right: 40%;
+    margin-top: 13%;
+    padding-bottom: 50px;
+    padding-top: 20px;
+    border-color: white;
+    border-radius: 20px;
+    background-color: #d6eaf8;
+    width: 40%;
+    margin: auto;
+}
+input{
+    height : 30px;
+    width : 80%;
+}
+textarea{
+    width: 80%;
+    height: 100px;
+}
+.button{
+    width: 98px;
+    height: 45px;
+    border-radius: 10px;
+    font-size: 15px;
+    background-color: black;
+    color: white;
+}
+h1{
+    color: #1b4f72;
+    text-align: center;
+    font-size: 2.4em;
+    margin-bottom: 60px;
+}
+h2{
+    text-align: center;
+    color: #1b4f72;
+    border-bottom: 3px solid #1b4f72;
+}
+.color{
+    color: #1b4f72;
+}
+iframe{
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+.centre{
+    width: 40;
+    margin: auto;
+}

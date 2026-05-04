@@ -1,0 +1,199 @@
+
+html, body {
+    height: 100%;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+body{
+    font-family: 'Nunito', sans-serif;
+    background-color : #d6eaf8;
+}
+h1{
+    width: 35%;
+    margin: auto;
+    padding-bottom: 10px;
+    color: #1b4f72;
+    font-size: 40px;
+    margin-top: 45px;
+    margin-bottom: 45px;
+    text-align: center;
+    border-bottom: 5px solid white;
+}
+.form_left{
+    margin-top: 23%;
+    margin-left: 5px;
+}
+.main{
+    padding-top: 40px;
+    padding-bottom: 70px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    height: 100%;
+}
+.left{
+    width: 25%;
+    height: 100%;
+    background-color : #d6eaf8;
+}
+.right{
+    width: 75%;
+    height: 100%;
+}
+.bouton_gauche{
+    background-color: #d6eaf8;
+    font-size : 17px;
+    padding: 10px;
+    margin-bottom: 8px;
+    width: 100%;
+    border: none;
+}
+.bouton_gauche:hover{
+    background-color: #bed7eb;
+    border: 2px solid white;
+    border-radius: 7px;
+}
+.box-info{
+    background-color: white;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    padding: 30px;
+    width: 65%;
+    margin: auto;
+    border-radius: 12px;
+}
+.items-info{
+    font-weight: 700;
+}
+.items{
+    font-size: 18px;
+    margin-bottom: 30px ;
+    margin-top: 30px
+}
+.titre-info{
+    font-size: 28px;
+    color: #1b4f72;
+    text-align: center;
+    margin-bottom: 45px ;
+}
+/* css icone  */
+.gauche{
+    padding-right: 6px;
+}
+/* css vos reservarion */
+.bloc_colum{
+    display: flex;
+    flex-direction: column;
+}
+.all_reserv{
+    display: flex;
+    flex-direction: row;
+}
+.box-infoRes{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: 30px;
+    width: 75%;
+    margin: auto;
+    border-radius: 12px;
+    margin-bottom: 200px;
+
+}
+.box_acti{
+    display: flex;
+    flex-direction: column;
+    width: 170px;
+    height: 130px;
+    border: none;
+    border-radius: 4px;
+    padding: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    
+}
+.nom_acti{
+    text-align: center;
+    font-size: 1em;
+    width: 60%;
+    margin: auto;
+    border-bottom: 2px solid #1b4f72;
+}
+.type_acti{
+    color: #1b4f72;
+}
+.icon_plus{
+    width: 5px;
+    display: flex;
+    align-items:center;
+}
+.titre_box_info{
+    display: flex;
+    justify-content: center;
+}
+.name_titre{
+    color: #1b4f72;
+    font-size: 1.1em;
+    font-weight: 550;
+}
+.all_acti{
+    display: flex;
+    flex-direction: row;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+.voy_acti{
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+}
+.box_supp{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    border-bottom:2px solid #1b4f72;
+    margin-top: 30px;
+    margin-bottom: 50px;
+    padding-bottom: 20px;
+
+}
+.btn_supp{
+    font-weight: bold;
+    background-color: #fa2d08;
+    border: none;
+    border-radius: 5px;
+    width: 120px;
+    height: 45px;
+    cursor: pointer;
+}
+.btn_supp:hover{
+    background-color: #ee2400;
+}
+.donnee_reserv{
+    display: flex;
+    justify-content: space-between;
+}
+.statut{
+    font-style: italic;
+    font-weight: lighter;
+}
+.prix_total{
+    margin-top: 25px;
+    text-align: center;
+    color: #1b4f72;
+}
+.not_acti{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
